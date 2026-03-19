@@ -1,7 +1,6 @@
 __pycache__/
 *.pyc
 *.pkl
-*.wav
 *.mp3
 .env
 venv/
